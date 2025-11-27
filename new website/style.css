@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.hidden {
+    display: none;
+}
+
+.container {
+  
+    width: 78.33%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    background-color: #FF136F;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 30px;
+    font-size: 22px;
+    box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: all .5s;
+}
+
+
+
+.menu:hover {
+    background-color: #d60253;
+    color: #FEEAE9;
+    border-radius: 8px;
+    box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.5);
+    transition: all .5s;
+}
+
+
+
+#featured {
+    margin-top: 50px;
+}
+
+#featured-container {
+    background-color: #FEEAE9;
+    border-radius: 12px;
+    justify-content: space-evenly;
+}
+
+#featured-content {
+    margin: 0 50px;
+}
+
+#featured-content h1 {
+    font-size: 48px;
+}
+
+#featured-content p {
+    color: #4e4e4e;
+    margin-top: 16px;
+}
+
+#featured-content h2 {
+    color: #FF136F;
+    font-size: 36px;
+    margin-top: 16px;
+}
+
+.featured-btn:hover {
+    background-color: rgb(2, 2, 2);
+    color: #FEEAE9;
+}
+
+
+
+#categories {
+    margin-top: 50px;
+}
+
+#category-container {
+    flex-direction: column;
+    align-items: baseline;
+}
+
+#category-container .title-heading {
+    font-size: 32px;
+}
+
+.category,
+.shoes,
+.backpack {
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+.category {
+    margin-top: 0px;
+}
+
+#category-box {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.category-card {
+    border-radius: 12px;
+    box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.5);
+}
+
+.card-1 {
+    background-color: #FF9C35;
+    padding: 20px 200px 20px 40px;
+    font-size: 30px;
+    color: #FFFFFF;
+    background-image: url('image/category-watch.png');
+    background-repeat: no-repeat;
+    background-position: 240px;
+    background-size: 50px;
+}
+
+.card-2 {
+    background-color: #FF136F;
+    padding: 20px 200px 20px 40px;
+    font-size: 30px;
+    color: #FFFFFF;
+    background-image: url('image/category-bag.png');
+    background-repeat: no-repeat;
+    background-position: 210px;
+    background-size: 70px;
+}
+
+.card-3 {
+    background-color: #3F07F8;
+    padding: 20px 200px 20px 40px;
+    font-size: 30px;
+    color: #FFFFFF;
+    background-image: url('image/category-shoe.png');
+    background-repeat: no-repeat;
+    background-position: 210px 20px;
+    background-size: 110px;
+}
+
+#shoes-box,
+#backpack-box {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.shoe-card,
+.backpack-card {
+    border: 2px solid #929292;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.shoe-card img,
+.backpack-card img {
+    width: 300px;
+}
+
+.shoe-card *,
+.backpack-card * {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.shoe-card h3,
+.backpack-card h3 {
+    font-size: 24px;
+}
+
+.shoe-card p,
+.backpack-card p {
+    font-size: 14px;
+    color: #4E4E4E;
+}
+
+.shoes-btn,
+.backpack-btn {
+    background-color: #000000;
+    color: #FEEAE9;
+    font-weight: normal;
+    padding: 12px 50px 12px 12px;
+    font-size: 20px;
+    background-image: url('image/right-arrow.png');
+    background-repeat: no-repeat;
+    background-position: 115px center;
+    background-size: 30px;
+}
+
+.shoes-btn:hover,
+.backpack-btn:hover {
+    background-color: #9c033e;
+    color: #000000;
+    font-weight: bold;
+}
+
+
+
+#newsletter-container {
+    background-color: #FFF2F1;
+    width: 78.33%;
+    margin: 80px auto;
+    border-radius: 5px;
+}
+
+#newsletter-content {
+    text-align: center;
+    padding: 100px;
+}
+
+#newsletter-content * {
+    margin-top: 8px;
+}
+
+#newsletter-content h2 {
+    font-size: 25px;
+}
+
+#newsletter-content p {
+    font-size: 14px;
+    color: #707070;
+}
+
+.newsletter-btn input[type='email'] {
+    padding: 12px 50px;
+    color: #CCCCCC;
+    border: none;
+    border-radius: 12px 0px 0px 12px;
+    background-color: #FFFFFF;
+    font-size: 20px;
+}
+
+.newsletter-btn button {
+    background-color: #FF136F;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 0px 12px 12px 0px;
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: bold;
+    transition: all .5s;
+}
+
+.newsletter-btn button:hover {
+    background-color: #000000;
+    color: #FEEAE9;
+    cursor: pointer;
+}
+
+
+
+
+
+@media screen and (max-width: 1200px) {
+    #featured-content h1 {
+        font-size: 30px;
+    }
+
+    #featured-content p {
+        font-size: 12px;
+    }
+
+    #featured-content h2 {
+        font-size: 24px;
+    }
+
+    .featured-btn {
+        padding: 12px 22px;
+        font-size: 20px;
+    }
+
+    #featured-image img {
+        max-width: 330px;
+    }
+
+    #featured-content {
+        margin-right: 0px;
+    }
+
+
+    .card-1,
+    .card-2,
+    .card-3 {
+        padding: 20px 150px 20px 20px;
+        font-size: 24px;
+    }
+
+    .card-1 {
+        background-image: url('image/category-watch.png');
+        background-position: 160px center;
+        background-size: 50px;
+    }
+
+    .card-2 {
+        background-image: url('image/category-bag.png');
+        background-position: 140px center;
+        background-size: 60px;
+    }
+
+    .card-3 {
+        background-image: url('image/category-shoe.png');
+        background-position: 130px center;
+        background-size: 100px;
+    }
+
+    .shoe-card img,
+    .backpack-card img {
+        max-width: 240px;
+    }
+
+    #shoes-box,
+    #backpack-box {
+        gap: 5px;
+    }
+
+}
+
+
+
+@media screen and (max-width: 1024px) {
+    #featured-content p {
+        font-size: 10px;
+    }
+
+    #featured-content h2 {
+        font-size: 22px;
+    }
+
+    .featured-btn {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+
+    #featured-image img {
+        max-width: 300px;
+    }
+
+
+    .shoe-card img,
+    .backpack-card img {
+        max-width: 225px;
+    }
+
+
+    .newsletter-btn input[type='email'] {
+        border-radius: 12px;
+        box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.3);
+    }
+
+    .newsletter-btn button {
+        padding: 8px 30px;
+        border-radius: 12px;
+        font-size: 18px;
+        color: #000000;
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+    #featured-container {
+        flex-direction: column;
+    }
+
+    #featured-content h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    #featured-image img {
+        max-width: 250px;
+    }
+
+    .featured-btn {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+
+    #featured-content h2 {
+        font-size: 18px;
+    }
+
+    #featured-content {
+        margin: 0 50px;
+    }
+
+
+    #category-box {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-1 {
+        background-position: 170px center;
+    }
+
+    .card-2 {
+        background-position: 160px center;
+    }
+
+    .card-3 {
+        background-position: 130px center;
+    }
+
+
+    #shoes-box,
+    #backpack-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .shoe-card,
+    .backpack-card {
+        text-align: center;
+        max-width: 80%;
+    }
+
+
+    .newsletter-btn input[type='email'] {
+        padding: 12px 30px;
+        max-width: 100%;
+    }
+}
+
+
+
+@media screen and (max-width: 568px) {
+    #header-container .logo img {
+        max-width: 120px;
+    }
+
+    #header-container .menu img {
+        max-width: 30px;
+    }
+
+    #featured-content h1 {
+        font-size: 25px;
+    }
+
+    #featured-image img {
+        max-width: 200px;
+    }
+
+    .featured-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    #featured-content h2 {
+        font-size: 16px;
+    }
+
+
+    .shoe-card,
+    .backpack-card {
+        text-align: center;
+        max-width: 100%;
+    }
+
+
+    #newsletter-content h2 {
+        font-size: 16px;
+    }
+    #newsletter-content p {
+        font-size: 12px;
+    }
+    .newsletter-btn input[type='email'] {
+        padding: 8px 16px;
+    }
+    .newsletter-btn button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
